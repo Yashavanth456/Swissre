@@ -67,3 +67,5 @@ public class SalaryAnalyzer {
         return depth;
     }
 }
+// Command to run the project: java -cp target/classes com.Swissre.SalaryAnalyzer employeesData.csv
+//Command to run tests: mvn test
